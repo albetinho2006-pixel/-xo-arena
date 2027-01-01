@@ -57,6 +57,7 @@ if(tournamentActive){
  else if(r==='draw'){tournamentNext=true;$('#resultTitle').textContent='Ronda empatada';$('#resultText').textContent='A ronda será repetida. Ainda podes conquistar a taça.'}
  else{tournamentActive=false;tournamentNext=false;$('#resultTitle').textContent='Fim do torneio';$('#resultText').textContent='Desta vez a taça escapou. Podes tentar novamente.'}
 }
+$('#difficulty').disabled=mode!=='cpu'||dailyMode||tournamentActive;
 history.unshift({date:new Date().toLocaleDateString('pt-PT'),mode:mode==='cpu'?'CPU':'Local',result:outcome});
 history=history.slice(0,8);if(dailyMode){if(mode==='cpu'&&r==='X'&&$('#difficulty').value==='hard')dailyDone=todayKey();dailyMode=false;$('#difficulty').disabled=mode!=='cpu'||tournamentActive}
 persist();render();beep(r==='draw'?320:760);setTimeout(()=>$('#modal').classList.add('show'),300)}
