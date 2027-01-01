@@ -1,4 +1,4 @@
-const CACHE='xo-arena-v5';
+const CACHE='xo-arena-v6';
 const FILES=['./','./index.html','./manifest.json','./icon.svg'];
 
 self.addEventListener('install',event=>{
