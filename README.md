@@ -11,16 +11,19 @@ Jogo do Galo premium, gratuito e preparado para funcionar offline.
 - PWA com cache offline após a primeira visita.
 
 ## Executar
-Abra `index.html` num navegador moderno. Para instalar como PWA e ativar o service worker, publique o repositório com GitHub Pages ou use um servidor local.
+Abra `index.html` num navegador moderno. Para instalar como PWA e ativar o service worker, publique o repositório num endereço HTTPS.
 
 ## Publicar com GitHub Pages
-1. Abra Settings → Pages.
-2. Em Build and deployment, escolha Deploy from a branch.
-3. Escolha a branch principal e a pasta /(root).
-4. Guarde e aguarde a publicação.
+O repositório inclui um workflow em `.github/workflows/pages.yml` que valida os ficheiros e publica automaticamente sempre que há alterações na branch `main`.
+
+Configuração inicial necessária:
+1. Abra **Settings → Pages** no repositório.
+2. Em **Build and deployment → Source**, selecione **GitHub Actions**.
+3. Abra o separador **Actions** e confirme a execução de **Deploy XO ARENA to GitHub Pages**.
+4. Quando terminar com sucesso, o GitHub apresenta o endereço público em **Settings → Pages**.
 
 ## Monetização futura
 O projeto está sem anúncios ou compras integrados nesta versão. Antes de monetizar, implementar anúncios com formatos permitidos e respeitar consentimento, políticas da plataforma e experiência do jogador. Não colocar anúncios a cada jogada.
 
 ## Estado
-Versão inicial 1.0. Ainda requer testes em diferentes navegadores e dispositivos antes de produção.
+Versão inicial 1.0 em evolução. O workflow de publicação está preparado, mas a ativação de GitHub Pages nas definições do repositório e os testes em dispositivos reais ainda estão pendentes.
